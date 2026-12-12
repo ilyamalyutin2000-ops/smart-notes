@@ -1,0 +1,8 @@
+{
+  "appId": "org.smartnotes.study",
+  "appName": "Умный конспект",
+  "webDir": "www",
+  "android": {
+    "adjustMarginsForEdgeToEdge": "auto"
+  }
+}
